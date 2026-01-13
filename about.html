@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Power Gym</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="about-root">
+<header class="nav">
+  <div class="nav-left">
+    <img src="assets/logo.jpg" alt="logo">
+    <span>POWER GYM</span>
+  </div>
+
+   <nav class="nav-center">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="membership.html">Membership</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="nav-right">
+     <button class="auth-btn ghost-btn" id="openLogin">Login</button>
+<button class="auth-btn solid-btn outline" id="openRegister">Register</button>
+  </div>
+
+  <div class="hamburger" onclick="toggleNav()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</header>
+<!-- ===== HEADER ===== -->
+<header class="about-header">
+  <h1>About Power Gym</h1>
+  <p>Strength • Discipline • Transformation</p>
+</header>
+
+<!-- ===== ZIG ZAG SECTION 1 ===== -->
+<section class="about-section">
+  <div class="about-row">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+      <p>
+        Power Gym is a premium fitness destination built for individuals
+        who value strength, health, and long-term performance.
+        We combine modern equipment with expert guidance.
+      </p>
+    </div>
+
+    <div class="about-icon">
+      <i class="fa-solid fa-dumbbell"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ZIG ZAG SECTION 2 ===== -->
+<section class="about-section about-glass">
+  <div class="about-row reverse">
+    <div class="about-text">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to help people transform their lives through
+        structured training, discipline, and consistency.
+        Fitness is not temporary — it’s a lifestyle.
+      </p>
+    </div>
+
+    <div class="about-icon">
+      <i class="fa-solid fa-bullseye"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ZIG ZAG SECTION 3 ===== -->
+<section class="about-section">
+  <div class="about-row">
+    <div class="about-text">
+      <h2>Expert Trainers</h2>
+      <p>
+        Our certified trainers focus on correct form, injury prevention,
+        and goal-oriented training programs tailored to each member.
+      </p>
+    </div>
+
+    <div class="about-icon">
+      <i class="fa-solid fa-user-shield"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ZIG ZAG SECTION 4 ===== -->
+<section class="about-section about-glass">
+  <div class="about-row reverse">
+    <div class="about-text">
+      <h2>Why Choose Us</h2>
+      <p>
+        Clean environment, premium equipment, flexible timings,
+        and a motivating atmosphere — Power Gym delivers results.
+      </p>
+    </div>
+
+    <div class="about-icon">
+      <i class="fa-solid fa-award"></i>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-grid">
+
+    <div>
+      <h3>Power Gym</h3>
+      <p>
+        The Action-Oriented Narrative We believe that strength is the foundation of all human performance and the key to lifelong vitality. By combining premium equipment with expert guidance. 
+      </p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="home.html"> Home</a>
+      <a href="about.html"> About</a>
+      <a href="membership.html"> Membership</a>
+      <a href="contact.html"> Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Mumbai, India</p>
+      <p><i class="fa-solid fa-phone"></i>Nilesh Gupta : +91 8655284527</p>
+      <p><i class="fa-solid fa-phone"></i>Krishna Gupta : +91 8591426972</p>
+      <p><i class="fa-solid fa-phone"></i>Ronit :  +91 8097618516</p> 
+      <p><i class="fa-solid fa-envelope"></i> powergym@gmail.com</p>
+    </div>
+
+    <div>
+      <h3>Social</h3>
+      <p><i class="fa-brands fa-instagram"></i> Instagram</p>
+      <p><i class="fa-brands fa-facebook"></i> Facebook</p>
+      <p><i class="fa-brands fa-youtube"></i> YouTube</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Power Gym. All Rights Reserved.
+  </div>
+</footer>
+<!-- AUTH MODAL -->
+<div class="auth-modal" id="authModal">
+
+  <div class="auth-backdrop"></div>
+
+  <div class="auth-box">
+    <button class="auth-close" id="closeAuth">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <!-- TABS -->
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-tab="login">Login</button>
+      <button class="auth-tab" data-tab="register">Register</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form class="auth-form active" id="loginForm">
+      <div class="auth-field">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" placeholder="Email" required>
+      </div>
+
+      <div class="auth-field">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="auth-submit">Login</button>
+    </form>
+
+    <!-- REGISTER -->
+    <form class="auth-form" id="registerForm">
+      <div class="auth-field">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" placeholder="Full Name" required>
+      </div>
+
+      <div class="auth-field">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" placeholder="Email" required>
+      </div>
+
+      <div class="auth-field">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="auth-submit">Create Account</button>
+    </form>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

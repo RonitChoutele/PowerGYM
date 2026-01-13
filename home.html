@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Power Gym</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="nav">
+  <div class="nav-left">
+    <img src="assets/logo.jpg" alt="logo">
+    <span>POWER GYM</span>
+  </div>
+
+   <nav class="nav-center">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="membership.html">Membership</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="nav-right">
+   <button class="auth-btn ghost-btn" id="openLogin">Login</button>
+<button class="auth-btn solid-btn outline" id="openRegister">Register</button>
+  </div>
+
+  <div class="hamburger" onclick="toggleNav()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Build Your <span>Best Body</span></h1>
+    <p>Elite training • Modern equipment • Real results</p>
+
+    <div class="hero-actions">
+      <button class="solid-btn"> <a class="white" href="membership.html">Join Now</a></button>
+      <button class="ghost-btn"><a class="white" href="about.html">explore</a></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section soft">
+  <h2>Why Power Gym?</h2>
+  <p class="subtext">
+    Designed for athletes, beginners & professionals who demand results.
+  </p>
+
+  <div class="features">
+    <div class="feature-item">
+      <i class="fa-solid fa-dumbbell"></i>
+      <span>Pro Equipment</span>
+    </div>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-fire"></i>
+      <span>Certified Trainers</span>
+    </div>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-clock"></i>
+      <span>24/7 Access</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MEMBERSHIP ================= -->
+<section class="section">
+  <h2>Membership Plans</h2>
+
+  <div class="pricing">
+    <div class="price">
+      <h3>Basic</h3>
+      <span>₹999</span>
+      <p>Gym Access</p>
+    </div>
+
+    <div class="price active">
+      <h3>Premium</h3>
+      <span>₹1999</span>
+      <p>Trainer + Diet</p>
+    </div>
+
+    <div class="price">
+      <h3>Elite</h3>
+      <span>₹2999</span>
+      <p>24/7 + Coach</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-grid">
+
+    <div>
+      <h3>Power Gym</h3>
+      <p>
+        The Action-Oriented Narrative We believe that strength is the foundation of all human performance and the key to lifelong vitality. By combining premium equipment with expert guidance. 
+      </p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="home.html"> Home</a>
+      <a href="about.html"> About</a>
+      <a href="membership.html"> Membership</a>
+      <a href="contact.html"> Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+     <p><i class="fa-solid fa-location-dot"></i> Mumbai, India</p>
+      <p><i class="fa-solid fa-phone"></i>Nilesh Gupta : +91 8655284527</p>
+      <p><i class="fa-solid fa-phone"></i>Krishna Gupta : +91 8591426972</p>
+      <p><i class="fa-solid fa-phone"></i>Ronit :  +91 8097618516</p> 
+      <p><i class="fa-solid fa-envelope"></i> powergym@gmail.com</p>
+    </div>
+
+    <div>
+      <h3>Social</h3>
+      <p><i class="fa-brands fa-instagram"></i> Instagram</p>
+      <p><i class="fa-brands fa-facebook"></i> Facebook</p>
+      <p><i class="fa-brands fa-youtube"></i> YouTube</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Power Gym. All Rights Reserved.
+  </div>
+</footer>
+<!-- AUTH MODAL -->
+<div class="auth-modal" id="authModal">
+
+  <div class="auth-backdrop"></div>
+
+  <div class="auth-box">
+    <button class="auth-close" id="closeAuth">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <!-- TABS -->
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-tab="login">Login</button>
+      <button class="auth-tab" data-tab="register">Register</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form class="auth-form active" id="loginForm">
+      <div class="auth-field">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" placeholder="Email" required>
+      </div>
+
+      <div class="auth-field">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="auth-submit">Login</button>
+    </form>
+
+    <!-- REGISTER -->
+    <form class="auth-form" id="registerForm">
+      <div class="auth-field">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" placeholder="Full Name" required>
+      </div>
+
+      <div class="auth-field">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" placeholder="Email" required>
+      </div>
+
+      <div class="auth-field">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="auth-submit">Create Account</button>
+    </form>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
